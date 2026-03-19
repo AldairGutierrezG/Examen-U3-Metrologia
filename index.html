@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cuestionario Unidad 3</title>
+
+<style>
+body{
+    font-family: 'Segoe UI';
+    margin:0;
+    background: linear-gradient(135deg,#0f2027,#2c5364,#1e7f5c);
+    color:#333;
+}
+
+/* HEADER */
+.header{
+    background:white;
+    padding:20px;
+    text-align:center;
+    position:relative;
+    border-bottom:5px solid #1e7f5c;
+}
+.logo{
+    position:absolute;
+    top:10px;
+    height:60px;
+}
+.logo.left{left:10px;}
+.logo.right{right:10px;}
+
+/* CONTENEDOR */
+.container{
+    max-width:900px;
+    margin:auto;
+    padding:20px;
+}
+
+/* TARJETAS */
+.card{
+    background:white;
+    padding:20px;
+    margin-bottom:20px;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.3);
+}
+
+/* LOGIN */
+.login{
+    text-align:center;
+    margin-top:100px;
+}
+.hidden{display:none;}
+
+/* INPUTS RESPONSIVOS */
+input, textarea{
+    width:100%;
+    max-width:100%;
+    padding:10px;
+    border-radius:8px;
+    border:1px solid #ccc;
+    margin-top:5px;
+    margin-bottom:15px;
+    box-sizing:border-box;
+}
+
+textarea{
+    min-height:80px;
+    resize:vertical;
+}
+
+/* PREGUNTAS */
+.question{
+    background:#f8f9fa;
+    padding:10px;
+    border-radius:8px;
+}
+
+.question label{
+    display:inline-block;
+    padding:6px 12px;
+    margin:5px;
+    border-radius:20px;
+    border:1px solid #ccc;
+    transition:0.2s;
+}
+
+.question input{
+    margin-right:5px;
+}
+
+.question label:hover{
+    background:#1e7f5c;
+    color:white;
+}
+
+@media(max-width:768px){
+    .question label{
+        display:block;
+    }
+}
+
+/* BOTÓN */
+button{
+    background:#f39c12;
+    color:white;
+    padding:12px 20px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    width:100%;
+    max-width:300px;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+    .logo{height:45px;}
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<div class="header">
+    <img src="utld.png" class="logo left">
+    <img src="renders.png" class="logo right">
+    <h2>Cuestionario Unidad 3</h2>
+</div>
+
+<!-- LOGIN -->
+<div class="login" id="login">
+     <h2>Acceso por Matricula</h2>
+    <input id="matricula" placeholder="Ingresa tu matrícula"><br><br>
+    <button onclick="loginAlumno()">Ingresar</button>
+    <p id="mensaje"></p>
+</div>
+
+<!-- APP -->
+<div id="app" class="hidden">
+<div class="container">
+
+<div class="card">
+<h2 id="nombreAlumno"></h2>
+<h3>Lee las siguientes preguntas y selecciona la opción correcta</h3>
+
+<div class="question">
+<p>1. ¿Qué es un sistema solar térmico?</p>
+<label><input type="radio" name="q1" value="0"> Genera electricidad</label>
+<label><input type="radio" name="q1" value="1"> Aprovecha calor del sol</label>
+<label><input type="radio" name="q1" value="0"> Energía nuclear</label>
+</div>
+
+<div class="question">
+<p>2. Función del colector solar:</p>
+<label><input type="radio" name="q2" value="1"> Captar energía solar</label>
+<label><input type="radio" name="q2" value="0"> Enfriar</label>
+<label><input type="radio" name="q2" value="0"> Medir presión</label>
+</div>
+
+<div class="question">
+<p>3. ¿Qué mide el rotámetro?</p>
+<label><input type="radio" name="q3" value="1"> Flujo</label>
+<label><input type="radio" name="q3" value="0"> Presión</label>
+<label><input type="radio" name="q3" value="0"> Temperatura</label>
+</div>
+
+<div class="question">
+<p>4. ¿Qué mide el manómetro?</p>
+<label><input type="radio" name="q4" value="1"> Presión</label>
+<label><input type="radio" name="q4" value="0"> Flujo</label>
+<label><input type="radio" name="q4" value="0"> Temperatura</label>
+</div>
+
+<div class="question">
+<p>5. Función de la bomba:</p>
+<label><input type="radio" name="q5" value="1"> Circular fluido</label>
+<label><input type="radio" name="q5" value="0"> Medir temperatura</label>
+<label><input type="radio" name="q5" value="0"> Generar energía</label>
+</div>
+
+</div>
+
+<div class="card">
+<h3>Responde las siguientes preguntas</h3>
+
+<p>6. ¿Por qué aumenta la temperatura del agua?</p>
+<textarea></textarea>
+
+<p>7. ¿Qué pasa si la bomba falla?</p>
+<textarea></textarea>
+
+<p>8. Importancia de eliminar aire del sistema:</p>
+<textarea></textarea>
+
+<p>9. ¿Dónde ocurre la transferencia de calor?</p>
+<textarea></textarea>
+
+<p>10. Relación entre flujo y temperatura:</p>
+<textarea></textarea>
+
+</div>
+
+<div class="card">
+<h3>Analiza el sistema y contesta...</h3>
+
+<p>11. Menciona 3 aplicaciones reales:</p>
+<textarea></textarea>
+
+<p>12. ¿Cómo mejorarías el sistema?</p>
+<textarea></textarea>
+
+<p>13. Variables que afectan el rendimiento:</p>
+<textarea></textarea>
+
+<p>14. Si Tin = 25°C y Tout = 40°C:</p>
+
+<label>Incremento de temperatura:</label>
+<input id="respuesta1">
+
+<label>¿Qué indica este resultado?</label>
+<textarea></textarea>
+
+</div>
+
+<center>
+<button onclick="guardar()">📄 Guardar y Descargar PDF</button>
+</center>
+
+</div>
+</div>
+
+<script>
+const URL_SCRIPT = "https://script.google.com/macros/s/AKfycbwQNPBEm531UXsBfCPkDN_80GasZJYL9wFdy6GQ7NfwFvCIxuhWT09eQrTpWlPNWkDT/exec";
+
+let matriculaGlobal = "";
+let nombreGlobal = "";
+
+function loginAlumno(){
+    const matricula = document.getElementById("matricula").value;
+
+    fetch(URL_SCRIPT,{
+        method:"POST",
+        body: JSON.stringify({matricula})
+    })
+    .then(r=>r.json())
+    .then(data=>{
+        if(data.status === "ok"){
+            matriculaGlobal = matricula;
+            nombreGlobal = data.nombre;
+
+            document.getElementById("login").classList.add("hidden");
+            document.getElementById("app").classList.remove("hidden");
+            document.getElementById("nombreAlumno").innerText = data.nombre;
+        }else{
+            document.getElementById("mensaje").innerText = "Matrícula no encontrada";
+        }
+    });
+}
+
+function guardar(){
+    let respuestas = [];
+
+    document.querySelectorAll("input[name^='q']").forEach(el=>{
+        respuestas.push(el.value);
+    });
+
+    fetch(URL_SCRIPT,{
+        method:"POST",
+        body: JSON.stringify({
+            matricula: matriculaGlobal,
+            respuestas: respuestas
+        })
+    });
+
+    window.print(); // PDF
+}
+</script>
+
+</body>
+</html>
